@@ -220,9 +220,11 @@ export default function App() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-20 border-b border-slate-200 bg-slate-50/90 backdrop-blur dark:border-ink-800 dark:bg-ink-950/90">
         <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3 px-5 py-3">
-          <div className="flex items-baseline gap-3">
+          <div className="flex items-center gap-3">
+            <img src="/brand/paymex-btc-wordmark.webp" alt="PAYMEX BTC" width={142} height={20} className="h-5 w-auto dark:invert" />
+            <span className="h-4 w-px bg-slate-300 dark:bg-ink-800" aria-hidden />
             <h1 className="text-[15px] font-semibold tracking-tight">Pay Mex Risk</h1>
-            <span className="text-[11px] uppercase tracking-[0.16em] text-slate-400">impulsado por Kiilonova</span>
+            <span className="hidden text-[11px] uppercase tracking-[0.16em] text-slate-400 sm:inline">impulsado por Kiilonova</span>
           </div>
           <div className="num flex flex-wrap items-center gap-x-5 gap-y-1 text-[11.5px] text-slate-600 dark:text-slate-300">
             <span>
@@ -248,8 +250,11 @@ export default function App() {
               {render[id]()}
             </div>
           ))}
-          <footer className="text-[10.5px] leading-relaxed text-slate-400 lg:col-span-2">
+          <footer className="flex items-start gap-3 text-[10.5px] leading-relaxed text-slate-400 lg:col-span-2">
+            <img src="/brand/paymex-icon.webp" alt="" aria-hidden width={14} height={19} className="mt-0.5 h-[19px] w-auto opacity-60 dark:invert" />
+            <span>
             Demostración cuantitativa. Etiquetas de origen: <b>Verificado</b> = dato contractual de la factura; <b>Estimado</b> = insumo de mercado editable, no conectado a un feed en vivo; <b>Simulado</b> = salida del modelo con semilla {model.seed}. No constituye recomendación de inversión. Las coberturas se ejecutan solo con contrapartes habilitadas y firma humana.
+            </span>
           </footer>
         </div>
         <div className="xl:sticky xl:top-[68px] xl:h-[calc(100vh-88px)]">
