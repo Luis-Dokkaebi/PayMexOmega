@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: 'cv11', 'ss01';
+}
+:root.dark {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 dark:bg-ink-950 dark:text-slate-100;
+}
+
+/* Todas las cifras: monoespaciadas y tabulares. */
+.num,
+table,
+svg text {
+  font-variant-numeric: tabular-nums;
+}
+.num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: -0.01em;
+}
+
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: #cbd5e1;
+  border-radius: 1px;
+  accent-color: #2563eb;
+}
+.dark input[type='range'] {
+  background: #1f2937;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #2563eb;
+  cursor: pointer;
+}
+.dark input[type='range']::-webkit-slider-thumb {
+  border-color: #111827;
+}
+input[type='range']::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: #2563eb;
+  border: 2px solid #fff;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+.katex {
+  font-size: 1.02em;
+}
